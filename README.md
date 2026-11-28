@@ -9,6 +9,7 @@ Software Engineer working on cloud-native infrastructure, Kubernetes and AI plat
 
 **Stack:** Go · Python · Kubernetes · Terraform · Docker · AWS · GCP · Linux
 
+
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
