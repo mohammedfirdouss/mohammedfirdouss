@@ -20,6 +20,6 @@ jobs:
       - name: Update blog posts
         uses: gautamkrishnar/blog-post-workflow@1.9.8
         with:
-          feed_list: "https://medium.com/feed/@mohammedfirdousaraoye"
+          feed_list: "https://mohammedfirdous.fyi/rss.xml"
           readme_path: README.md
           gh_token: ${{ secrets.GITHUB_TOKEN }}
