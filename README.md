@@ -9,6 +9,8 @@ Software Engineer focused on cloud infrastructure, Kubernetes and continuous del
 
 **Stack:** Kubernetes · Go · Python · Terraform · Docker · AWS · GCP · Istio · Prometheus · Linux
 
+
+
 ## Projects
 
 - [deploy-window-operator](https://github.com/mohammedfirdouss/deploy-window-operator): Kubernetes operator that only lets selected Deployments roll out during set time windows
